@@ -194,7 +194,3 @@ pyinstaller --onefile --name vonniespeaker \
 Внешних зависимостей для работы нет. Буфер обмена использует системные
 утилиты: `powershell`/`clip` на Windows, `wl-paste`/`xclip`/`xsel` на Linux,
 с fallback на tkinter.
-
-## Лицензия
-
-MIT
